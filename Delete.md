@@ -8,10 +8,12 @@
 
 ### Description
 
-Once the passwords has been entered and the tick box selected the user can select Delete Account, Blox Secure checks the password then deletes the entire local storage.
+Once the passwords has been entered and the tick box selected the user can select Delete Account, Blox Secure checks the password then Blox Store deletes the entire local storage.
 
 ### Functions
 
+Blox Secure: Confirm the password provided is correct
+Blox Store: Delete all the local storage
 
 ### Links
 
