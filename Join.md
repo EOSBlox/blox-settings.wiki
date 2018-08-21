@@ -1,5 +1,3 @@
-### Join
-
 ![](https://i.imgur.com/cmhX0It.png)
 
 Once Username and passwords have been entered and the tick box checked the user can select Join, The username is checked to ensure its available via Blox Account, key-pairs are generated at the same time via Blox Keypair. if the username is available it gets registered via Blox Account, once registered Blox Secure uses the password to encrypt the private keys before Blox store saves the account to local storage, marking the account as Active. On completion the user is redirected to the Complete URL, on Error the user is shown the error of his ways.
