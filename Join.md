@@ -18,5 +18,4 @@ Once Username and passwords have been entered and the tick box checked the user 
 * Blox Save: Save Account to local storage.
 
 ### Links
-
-Already have an account? Login
+[Already have an account? Login](https://github.com/EOSBlox/blox-settings/wiki/Login)
