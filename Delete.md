@@ -12,9 +12,9 @@ Once the passwords has been entered and the tick box selected the user can selec
 
 ### Functions
 
-Blox Secure: Confirm the password provided is correct
-Blox Store: Delete all the local storage
+* Blox Secure: Confirm the password provided is correct
+* Blox Store: Delete all the local storage
 
 ### Links
 
-Login
+[Login](https://github.com/EOSBlox/blox-settings/wiki/Login)
