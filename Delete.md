@@ -17,4 +17,4 @@ Once the passwords has been entered and the tick box selected the user can selec
 
 ### Links
 
-[Login](https://github.com/EOSBlox/blox-settings/wiki/Login)
+[Remembered the password? Login](https://github.com/EOSBlox/blox-settings/wiki/Login)
