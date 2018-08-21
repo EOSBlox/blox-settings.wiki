@@ -18,5 +18,5 @@ Once the passwords has been entered the user can select Log In, Blox Store retri
 
 ### Links
 
-* Don't have an account? Register
+[Don't have an account? Join](https://github.com/EOSBlox/blox-settings/wiki/Join)
 * Forgot password? delete account
