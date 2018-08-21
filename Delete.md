@@ -1,6 +1,6 @@
 ### Layout
 
-<img src="https://i.imgur.com/jmlblOY.png" width="450px"/>
+<img src="https://i.imgur.com/fQRQ6Oz.png" width="450px"/>
 
 ### Components
 
