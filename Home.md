@@ -2,7 +2,7 @@
 
 The aim is to provide a familiar user settings experience.
 
-![](https://i.imgur.com/jtdqOrB.png)
+![](https://i.imgur.com/xTwsBEo.png)
 
 Blox Settings is a single component with many screens, the creation of the pages and the navigation between the pages is outside of the scope and is expected to be added by the user with iron-pages.
 
