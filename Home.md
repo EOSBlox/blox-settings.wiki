@@ -1,6 +1,6 @@
 ### Setup
 
-The aim is to provide a familiar user management experience.
+The aim is to provide a familiar user settings experience.
 
 ![](https://i.imgur.com/jtdqOrB.png)
 
