@@ -1,6 +1,6 @@
 ### Layout
 
-<img src="https://i.imgur.com/tESf2A3.png" width="450px"/>
+<img src="https://i.imgur.com/u2Zc4iI.png" width="450px"/>
 
 ### Components
 
@@ -16,3 +16,7 @@ Once Username and passwords have been entered and the tick box checked the user 
 * Blox Keypair: Generate Keypairs
 * Blox Secure: Encrypt
 * Blox Save: Save Account to local storage.
+
+### Links
+
+Already have an account? Login
