@@ -8,7 +8,7 @@
 
 ### Description
 
-Blox Store retreives the profile thats marked as Active
+Blox Store retrieves the profile thats marked as Active
 
 ### Functions
 
