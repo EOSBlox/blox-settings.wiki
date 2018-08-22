@@ -4,7 +4,7 @@
 
 ### Components
 
-![](https://i.imgur.com/EBZckm5.png)
+![](https://i.imgur.com/tn6e2lZ.png)
 
 ### Description
 
