@@ -15,7 +15,7 @@ Once Username and passwords have been entered and the tick box checked the user 
 * Blox Account: Check If the 12 Character username is available.
 * Blox Keypair: Generate Keypairs
 * Blox Secure: Encrypt
-* Blox Save: Save Account to local storage.
+* Blox Store: Save Account to local storage.
 
 ### Links
 [Already have an account? Login](https://github.com/EOSBlox/blox-settings/wiki/Login)
